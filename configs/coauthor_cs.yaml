@@ -1,0 +1,27 @@
+dataset: Coauthor_CS
+seed: 2024
+gpu: 0
+
+model:
+  num_heads: 4
+  num_layers: 1
+  hidden_dim: 48
+  feat_drop: 0.5
+  attn_drop: 0.7
+  negative_slope: 0.2
+
+training:
+  epochs: 2000
+  lr: 0.001
+  weight_decay: 1.0e-4
+  early_stop: 100
+  batch_size: 5000
+
+loss:
+  tau: 1.0
+  p_tau: 0.3
+  n_tau: 5
+
+similarity:
+  alpha: 0.02
+  beta: 0.002

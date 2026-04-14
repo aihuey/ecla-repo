@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+
+# Data (large)
+data/*/
+!data/.gitkeep
+
+# Outputs
+outputs/
+
+# Checkpoints
+*.pth
+*.pt
+
+# Logs
+*.log
+train*.txt
+
+# Project docs (auto-generated)
+CLAUDE.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Torch
+*.pth
