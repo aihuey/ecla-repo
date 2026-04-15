@@ -1,6 +1,6 @@
-# MultiHeadGAT: Semi-Supervised Node Classification
+# ECLA
 
-Multi-head Graph Attention Network with contrastive learning for semi-supervised node classification on citation networks and Amazon co-purchase graphs.
+ECLA: Multi-head Graph Attention Network with contrastive learning for semi-supervised node classification on citation networks and Amazon co-purchase graphs.
 
 ## Quick Start
 
@@ -23,14 +23,6 @@ python scripts/train.py --dataset Coauthor_CS
 
 Configuration is auto-loaded from `configs/<dataset>.yaml`. Hyperparameters can be tuned by editing the corresponding config file.
 
-### Evaluation
-
-Evaluate saved embeddings (without re-training):
-
-```bash
-python scripts/evaluate.py --dataset Cora
-```
-
 ## Project Structure
 
 ```
@@ -39,13 +31,11 @@ ECLA/
 ├── core/             # Core modules
 │   ├── data.py       # Dataset loading, splits, seed setup
 │   ├── loss.py       # Multi-head contrastive loss
-│   ├── propagate.py # Positive/negative sample selection (Katz + feature similarity)
-│   └── trainer.py    # Training loop and evaluation
+│   └── propagate.py  # Positive/negative sample selection (Katz + feature similarity)
 ├── models/
 │   └── gat.py       # MultiHeadGAT model
 ├── scripts/
-│   ├── train.py     # Training entry point
-│   └── evaluate.py  # Evaluation entry point
+│   └── train.py    # Training entry point
 ├── outputs/         # Training outputs (embeddings, checkpoints, logs)
 └── data/            # Graph datasets
 ```
