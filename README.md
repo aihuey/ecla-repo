@@ -1,6 +1,6 @@
 # ECLA
 
-ECLA: Multi-head Graph Attention Network with contrastive learning for semi-supervised node classification on citation networks and Amazon co-purchase graphs.
+ECLA code implement.
 
 ## Quick Start
 
